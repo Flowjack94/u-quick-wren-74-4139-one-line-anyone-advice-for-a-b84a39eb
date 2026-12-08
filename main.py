@@ -9,6 +9,8 @@ Python standard library only.
 import os
 
 LINE = "Put your shoes by the door tonight, so tomorrow starts before the doubt wakes up."
+# One concrete scene (shoes by the door), one action for tonight, second person —
+# the advice works the same day instead of asking for a fresh start in the abstract.
 
 
 def main() -> None:
